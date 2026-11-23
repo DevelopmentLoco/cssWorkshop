@@ -1,0 +1,20 @@
+/* =========================================================
+   RETO 01: MEDIDAS RELATIVAS (vh, rem, %) Y BOX MODEL
+   Objetivo: Lograr que tu diseño se vea como resultado-esperado.jpg
+   sin modificar el archivo index.html.
+   ========================================================= */
+
+/* 1. Aplica box-sizing: border-box y reinicia margin y padding en todos los elementos (*) */
+
+
+/* 2. Configura html y body (fondo oscuro #0f172a, texto claro #f8fafc) */
+
+
+/* 3. Haz que .pantalla-completa ocupe al menos el 100% de la altura de la pantalla (100vh) y tenga padding en rem */
+
+
+/* 4. Limita .tarjeta-promo con width: 90%, max-width: 640px, céntrala con margin: 2rem auto y dale padding: 2.5rem y border-radius */
+
+
+/* 5. Usa display: inline-block en .etiqueta, .caja-metrica y .boton para que acepten padding, width y márgenes verticales */
+
