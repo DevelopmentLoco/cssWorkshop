@@ -19,12 +19,106 @@ body {
 }
 
 /* 1. En .navbar usa display: flex, justify-content: space-between y align-items: center */
-
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 2px solid #334155;
+  border-radius: 999px;
+  padding: 1rem 2rem;
+  background-color: #1e293b;
+}
 
 /* 2. En .nav-links usa display: flex y gap: 2rem para separar los enlaces */
-
+.nav-links {
+  display: flex;
+  gap: 2rem;
+}
 
 /* 3. En .fila-stats usa display: flex y gap: 1.5rem. Haz que cada .stat-card tenga flex: 1 y a su vez sea un contenedor flex para alinear el icono y el texto */
+.fila-stats  {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2rem;
+}
 
+.stat-card {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  padding: 1.25rem;
+  border-radius: 1rem;
+}
 
 /* 4. En .info usa display: flex y flex-direction: column para apilar .valor y .etiqueta */
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.logo {
+  font-size: 1.35rem;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #38bdf8;
+}
+
+.nav-links a{
+  display: inline-block;
+  text-decoration: none;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.btn-acceso {
+  text-decoration: none;
+  color: #090d16;
+  background-color:  #38bdf8;
+  padding: 0.5rem 1.25rem;
+  border-radius: 0.5rem;
+  font-weight: bold;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.valor {
+  font-weight: bold;
+  font-size: 1.05rem;
+  color: #38bdf8;
+}
+
+.etiqueta {
+  font-size: 0.88rem;
+  color: #94a3b8;
+  line-height: 1.4;
+}
+
+
+.panel-central {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.icono {
+  width: 46px;
+  height: 46px;
+  background-color:  rgba(56, 189, 248, 0.15);
+  border-radius: 0.85rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.25rem;
+}
+
