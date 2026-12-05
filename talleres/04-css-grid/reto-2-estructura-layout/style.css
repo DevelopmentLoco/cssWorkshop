@@ -20,9 +20,103 @@ body {
 
 /* 1. En .layout-grid activa display: grid con 2 columnas (220px 1fr),
       3 filas (72px 1fr 60px), gap: 1rem y min-height: calc(100vh - 3rem) */
+.layout-grid {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  grid-template-rows: 72px 1fr 60px;
+  gap: 1rem;
+  min-height: calc(100vh - 3rem);
+  max-width: 960px;
+  margin: 0 auto;
+}
 
+.header,
+.sidebar
+.main-container,
+.footer {
+  background-color: #1e293b;
+  border: 2px solid #334155;
+  border-radius: 999px;
+  padding: 1.25rem;
+}
 
 /* 2. Haz que .header y .footer ocupen todas las columnas con grid-column: 1 / -1 */
+.header,
+.footer {
+  grid-column: 1 / -1 ;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-color: #f59e0b;
+}
 
+.header {
+  border-color: #38bdf8;
+}
 
 /* 3. En .sub-grid (dentro de .main-content) crea una grilla interna de 3 columnas iguales con repeat(3, 1fr) */
+.sub-grid,
+.main-content {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.widget {
+  background-color: #0f172a;
+  border: 1px dashed #475569;
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: #94a3b8;
+}
+
+
+.sidebar {
+  border-color: #818cf8; 
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  border-color: #818cf8;
+}
+
+.menu-skeleton {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.menu-skeleton li {
+  height: 36px;
+  background-color: #0f172a;
+  border-radius: 0.5rem;
+  border: 1px solid #334155;
+}
+
+.main-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.main-content {
+  border-color: #22c55e; 
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+code {
+  font-family: monospace;
+  background-color: #0f172a;
+  color: #38bdf8;
+  padding: 0.25rem 0.6rem;
+  border-radius: 0.4rem;
+  font-size: 0..85rem;
+}
